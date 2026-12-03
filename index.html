@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0e1f">
+<meta property="og:title" content="Fahim & Jim">
+<meta property="og:description" content="আমরা দূরে আছি">
+<title>Fahim ♥ Jim</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+  <section class="hero">
+    <header>
+      <div class="avatar">
+        <div class="halo"></div><div class="ring"></div>
+        <div class="orb" aria-hidden="true"><b style="--a:0deg;--i:0">♥</b><b style="--a:45deg;--i:1">✦</b><b style="--a:90deg;--i:2">♥</b><b style="--a:135deg;--i:3">✦</b><b style="--a:180deg;--i:4">♥</b><b style="--a:225deg;--i:5">✦</b><b style="--a:270deg;--i:6">♥</b><b style="--a:315deg;--i:7">✦</b></div>
+        <img src="logo.png" alt="Fahim ar Jim">
+      </div>
+      <h1><span class="nm">Fahim</span><b class="amp" aria-hidden="true">♥</b><span class="nm">Jim</span></h1>
+      <p class="tag" id="tag">আমরা দূরে আছি</p>
+    </header>
+    <section class="card timer" aria-label="দূরে থাকার সময়">
+      <h2 class="cap">দূরত্বের হিসাব</h2>
+      <div id="clock"></div>
+      <p class="since">২৮ নভেম্বর ২০২৬, শনিবার, সকাল ১০টা থেকে</p>
+      <p id="say" class="say"></p>
+    </section>
+  </section>
+
+  <section id="days" class="days" hidden></section>
+
+  <div class="actions">
+    <button class="btn" id="story"><svg viewBox="0 0 24 24" class="hb"><path fill="currentColor" d="M12 21C5 16 2 12 2 8.500 2 5.500 4.300 3.500 6.800 3.500c2 0 3.900 1 5.200 3 1.300-2 3.200-3 5.200-3C19.700 3.500 22 5.500 22 8.500 22 12 19 16 12 21z"/></svg>আমাদের কথা</button>
+    <a class="btn yt" href="https://youtube.com/@alwaysfahimjim?si=qBkhmNbLXuqPB13g" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="pl"><path fill="currentColor" stroke="none" d="M8 5v14l11-7z"/></svg>YouTube চ্যানেল</a>
+  </div>
+
+  <section class="card love">
+    <h2 class="cap">ভালোবাসা ও গোপন কথা</h2>
+    <button id="heart" aria-label="ভালোবাসা পাঠান">
+      <svg viewBox="0 0 32 29" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd1dc"/><stop offset=".55" stop-color="#f06a8a"/><stop offset="1" stop-color="#c2305e"/></linearGradient></defs>
+        <path fill="url(#g)" d="M16 28C6 21 1 15.500 1 9.200 1 4.500 4.600 1 9 1c3 0 5.500 1.600 7 4.200C17.500 2.600 20 1 23 1c4.400 0 8 3.500 8 8.200C31 15.500 26 21 16 28z"/>
+      </svg>
+    </button>
+    <output id="count">…</output>
+    <p id="note">বার ভালোবাসা এসেছে</p>
+    <div class="sep"></div>
+    <textarea id="secret" rows="3" maxlength="500" placeholder="আমাদের জন্য একটা গোপন কথা লিখুন…"></textarea>
+    <button class="btn" id="send"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>গোপন কথা পাঠান</button>
+    <p id="sent" class="sent"></p>
+  </section>
+</main>
+<footer id="ft"><span>All rights reserved by</span> <b>@AlwaysFahimJim</b></footer>
+<script src="script.js"></script>
+</body>
+</html>
